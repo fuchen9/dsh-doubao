@@ -1,0 +1,7 @@
+# dsh-doubao：DSH 内置豆包浏览器
+# 右侧栏多出一个「豆包」页签，实时画面 + 鼠标键盘直通；
+# 底层是独立用户目录的 Edge（登录态持久化）+ CDP 驱动，
+# 生成的图片由 doubao_* 工具落盘，DSH 可直接读取。
+- insert:
+    - id: dsh-doubao
+      name: "dsh-doubao"
