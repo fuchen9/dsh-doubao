@@ -1,6 +1,6 @@
 {
   "name": "dsh-doubao",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "private": true,
   "description": "DSH 内置豆包浏览器：右侧面板实时显示豆包页面，可直接对话生图；生成的图片可落盘给 DSH 直接读取；独立 Edge 用户目录持久保存登录态，重启无需重新登录。",
